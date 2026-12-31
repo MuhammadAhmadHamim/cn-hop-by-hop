@@ -95,9 +95,13 @@ cn-hop-by-hop/
             |   ├── basic_client.py
             |   └── basic_server.py
             |
-            └── 02_continuous_working/
-                ├── continuous_client.py
-                └── continuous_server.py
+            ├── 02_continuous_working/
+            |   ├── continuous_client.py
+            |   └── continuous_server.py
+            |
+            └── 03_char_counting/
+                ├── char_count_client.py
+                └── char_count_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -182,6 +186,7 @@ cn-hop-by-hop/
 |---|---|
 | **Basic Working** | A client sends a lowercase message and the server returns it in uppercase |
 | **Continuous Working** | The client keeps sending messages until the user types `exit` |
+| **Char Counting** | The server replies with the number of characters in each message |
 
 > *Each message travels on its own, with no connection set up first (`sendto` / `recvfrom`).*
 </details>
