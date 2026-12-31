@@ -91,9 +91,13 @@ cn-hop-by-hop/
 |
 └── 🔌 06_socket_programming/
         └── udp/
-            └── 01_basic_working/
-                ├── basic_client.py
-                └── basic_server.py
+            ├── 01_basic_working/
+            |   ├── basic_client.py
+            |   └── basic_server.py
+            |
+            └── 02_continuous_working/
+                ├── continuous_client.py
+                └── continuous_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -177,6 +181,7 @@ cn-hop-by-hop/
 | Task | What It Shows |
 |---|---|
 | **Basic Working** | A client sends a lowercase message and the server returns it in uppercase |
+| **Continuous Working** | The client keeps sending messages until the user types `exit` |
 
 > *Each message travels on its own, with no connection set up first (`sendto` / `recvfrom`).*
 </details>
