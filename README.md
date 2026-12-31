@@ -284,6 +284,8 @@ Original Message: hello network
 Modified Message: HELLO NETWORK
 ```
 
+---
+
 ## ◈ Skills Being Forged
 
 <div align="center">
