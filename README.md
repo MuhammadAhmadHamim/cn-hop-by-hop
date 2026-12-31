@@ -260,7 +260,7 @@ Open a `.pkt`, click any router, and check the **CLI** tab (`show running-config
 
 ---
 
-### Running the socket labs
+## ◈ Running the socket labs
 
 Needs Python 3 only. The `socket` module is in the standard library, so there is nothing to install.
 
