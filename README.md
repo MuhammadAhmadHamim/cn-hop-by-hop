@@ -4,7 +4,7 @@
 
 <br/>
 
-![Tools](https://img.shields.io/badge/Tools-Packet%20Tracer%20%7C%20Wireshark-3dd1f0?style=for-the-badge&labelColor=161d25)
+![Tools](https://img.shields.io/badge/Tools-Packet%20Tracer%20%7C%20Wireshark%20%7C%20Python-3dd1f0?style=for-the-badge&labelColor=161d25)
 ![Focus](https://img.shields.io/badge/Focus-Computer%20Networks-e6eef3?style=for-the-badge&labelColor=161d25)
 ![Semester](https://img.shields.io/badge/Semester-4%20%C2%B7%20Fall%202026-5f7083?style=for-the-badge&labelColor=161d25)
 ![Status](https://img.shields.io/badge/Status-🔨%20Actively%20Growing-3dd1f0?style=for-the-badge&labelColor=161d25)
@@ -103,9 +103,13 @@ cn-hop-by-hop/
             |   ├── char_count_client.py
             |   └── char_count_server.py
             |
-            └── 04_echoing/
-                ├── echo_client.py
-                └── echo_server.py
+            ├── 04_echoing/
+            |   ├── echo_client.py
+            |   └── echo_server.py
+            |
+            └── 05_chatting/
+                ├── chat_client.py
+                └── chat_server.py
 
 ```
 
@@ -193,6 +197,7 @@ cn-hop-by-hop/
 | **Continuous Working** | The client keeps sending messages until the user types `exit` |
 | **Char Counting** | The server replies with the number of characters in each message |
 | **Echoing** | The server returns each message and logs the client's address |
+| **Chatting** | The server answers with a fixed sequence of replies and shuts down at the end |
 
 > *Each message travels on its own, with no connection set up first (`sendto` / `recvfrom`).*
 </details>
