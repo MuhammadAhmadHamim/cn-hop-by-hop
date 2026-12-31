@@ -76,18 +76,24 @@ cn-hop-by-hop/
 |           ├── http_embedded_objects.pcapng
 |           └── http_embedded_objects_answers.txt
 |
-└── 🖥️ 05_application_layer/
-        ├── web_server/
-        |   ├── web_server.pkt
-        |   └── web_server.txt
-        |
-        ├── mail_server/
-        |   ├── mail_server.pkt
-        |   └── mail_server.txt
-        |
-        └── dns_server/
-            ├── dns_server.pkt
-            └── dns_server.txt
+├── 🖥️ 05_application_layer/
+|       ├── web_server/
+|       |   ├── web_server.pkt
+|       |   └── web_server.txt
+|       |
+|       ├── mail_server/
+|       |   ├── mail_server.pkt
+|       |   └── mail_server.txt
+|       |
+|       └── dns_server/
+|           ├── dns_server.pkt
+|           └── dns_server.txt
+|
+└── 🔌 06_socket_programming/
+        └── udp/
+            └── 01_basic_working/
+                ├── basic_client.py
+                └── basic_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -160,6 +166,24 @@ cn-hop-by-hop/
 > *Every layer from the earlier labs has a reason to exist here.*
 </details>
 
+<details>
+<summary><b>🔌 06 — Socket Programming &nbsp;|&nbsp; Where the Code Meets the Wire</b></summary>
+<br/>
+
+<details>
+<summary><b>📨 UDP Sockets &nbsp;|&nbsp; No Handshake, Just Datagrams</b></summary>
+<br/>
+
+| Task | What It Shows |
+|---|---|
+| **Basic Working** | A client sends a lowercase message and the server returns it in uppercase |
+
+> *Each message travels on its own, with no connection set up first (`sendto` / `recvfrom`).*
+</details>
+
+> *Same client–server idea, two very different promises about delivery.*
+</details>
+
 **Coming up:** whatever the rest of the course covers. This section gets updated as labs land.
 
 ---
@@ -176,12 +200,13 @@ Tracing the course, one hop at a time:
   3   03_ip_addressing           subnetting · VLSM
   4   04_packet_analysis         Wireshark header reading
   5   05_application_layer       web · mail · DNS servers
-  6      *        *        *     Request timed out.
+  6   06_socket_programming      udp
+  7      *        *        *     Request timed out.
 
 Trace not complete.
 ```
 
-Hop 6 is the next lab. It hasn't answered yet.
+Hop 7 is the next lab. It hasn't answered yet.
 
 ---
 
@@ -208,10 +233,35 @@ cd cn-hop-by-hop
 - **`.pkt` files** open in [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (built with version `9.0.1.858`). A free Cisco Networking Academy account is needed to download it.
 - **`.pcapng` files** open in [Wireshark](https://www.wireshark.org/).
 - **`.txt` files** are plain text and readable right here on GitHub.
+- **`.py` files** run with Python 3 (see *Running the socket labs* below).
 
 Open a `.pkt`, click any router, and check the **CLI** tab (`show running-config`) to see the finished setup. The matching `.txt` shows the commands that built it.
 
 ---
+
+### Running the socket labs
+
+Needs Python 3 only. The `socket` module is in the standard library, so there is nothing to install.
+
+Each task is a server/client pair. Open **two terminals** in the task's folder:
+
+```bash
+# Terminal 1: start the server first
+python basic_server.py
+
+# Terminal 2: then run the client
+python basic_client.py
+```
+
+Both sides use `localhost` and port `1202`, so the two programs talk on your own machine. Stop a server with `Ctrl+C`, or by sending its exit message (`exit` / `goodbye`, depending on the task).
+
+Example session (UDP, task 1):
+
+```
+Enter your message (lowercase): hello network
+Original Message: hello network
+Modified Message: HELLO NETWORK
+```
 
 ## ◈ Skills Being Forged
 
@@ -228,6 +278,8 @@ Open a `.pkt`, click any router, and check the **CLI** tab (`show running-config
 ![](https://img.shields.io/badge/Services-Web-e6eef3?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Services-Mail-e6eef3?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Services-DNS-e6eef3?style=flat-square&logoColor=white)
+![](https://img.shields.io/badge/Language-Python-e6eef3?style=flat-square&logoColor=white)
+![](https://img.shields.io/badge/Sockets-UDP-e6eef3?style=flat-square&logoColor=white)
 
 </div>
 
