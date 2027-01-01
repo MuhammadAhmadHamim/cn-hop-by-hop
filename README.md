@@ -120,9 +120,13 @@ cn-hop-by-hop/
             |   ├── continuous_client.py
             |   └── continuous_server.py
             |
-            └── 03_chatting/
-                ├── chat_client.py
-                └── chat_server.py
+            ├── 03_chatting/
+            |   ├── chat_client.py
+            |   └── chat_server.py
+            |
+            └── 04_vowel_counting/
+                ├── word_vowel_client.py
+                └── word_vowel_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -223,6 +227,7 @@ cn-hop-by-hop/
 | **Basic Working** | A client connects, sends a lowercase message, receives it in uppercase, and the connection closes |
 | **Continuous Working** | One connection stays open while messages flow until the user types `exit` |
 | **Chatting** | The server answers five messages with a fixed sequence of replies and ends with a goodbye |
+| **Vowel Counting** | The server receives a sentence and returns its total words and total vowels |
 
 > *The client and server agree on a connection before any data flows (`connect` / `accept` / `send` / `recv`).*
 </details>
@@ -347,3 +352,4 @@ This repo holds everything I learned in the course, not just a final project. So
 *One hop at a time. TTL not yet exceeded.*
 
 </div>
+| **Calculator** | The client sends an arithmetic expression and the server computes and returns the result |
