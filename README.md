@@ -124,9 +124,13 @@ cn-hop-by-hop/
             |   ├── chat_client.py
             |   └── chat_server.py
             |
-            └── 04_vowel_counting/
-                ├── word_vowel_client.py
-                └── word_vowel_server.py
+            ├── 04_vowel_counting/
+            |   ├── word_vowel_client.py
+            |   └── word_vowel_server.py
+            |
+            └── 05_calculator/
+                ├── calculator_client.py
+                └── calculator_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -228,6 +232,7 @@ cn-hop-by-hop/
 | **Continuous Working** | One connection stays open while messages flow until the user types `exit` |
 | **Chatting** | The server answers five messages with a fixed sequence of replies and ends with a goodbye |
 | **Vowel Counting** | The server receives a sentence and returns its total words and total vowels |
+| **Calculator** | The client sends an arithmetic expression and the server computes and returns the result |
 
 > *The client and server agree on a connection before any data flows (`connect` / `accept` / `send` / `recv`).*
 </details>
