@@ -90,27 +90,31 @@ cn-hop-by-hop/
 |           └── dns_server.txt
 |
 └── 🔌 06_socket_programming/
-        └── udp/
-            ├── 01_basic_working/
-            |   ├── basic_client.py
-            |   └── basic_server.py
-            |
-            ├── 02_continuous_working/
-            |   ├── continuous_client.py
-            |   └── continuous_server.py
-            |
-            ├── 03_char_counting/
-            |   ├── char_count_client.py
-            |   └── char_count_server.py
-            |
-            ├── 04_echoing/
-            |   ├── echo_client.py
-            |   └── echo_server.py
-            |
-            └── 05_chatting/
-                ├── chat_client.py
-                └── chat_server.py
-
+        ├── udp/
+        |   ├── 01_basic_working/
+        |   |   ├── basic_client.py
+        |   |   └── basic_server.py
+        |   |
+        |   ├── 02_continuous_working/
+        |   |   ├── continuous_client.py
+        |   |   └── continuous_server.py
+        |   |
+        |   ├── 03_char_counting/
+        |   |   ├── char_count_client.py
+        |   |   └── char_count_server.py
+        |   |
+        |   ├── 04_echoing/
+        |   |   ├── echo_client.py
+        |   |   └── echo_server.py
+        |   |
+        |   └── 05_chatting/
+        |       ├── chat_client.py
+        |       └── chat_server.py
+        |
+        └── tcp/
+            └── 01_basic_working/
+                ├── basic_client.py
+                └── basic_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -202,6 +206,17 @@ cn-hop-by-hop/
 > *Each message travels on its own, with no connection set up first (`sendto` / `recvfrom`).*
 </details>
 
+<details>
+<summary><b>🔗 TCP Sockets &nbsp;|&nbsp; A Connection First, Then the Conversation</b></summary>
+<br/>
+
+| Task | What It Shows |
+|---|---|
+| **Basic Working** | A client connects, sends a lowercase message, receives it in uppercase, and the connection closes |
+
+> *The client and server agree on a connection before any data flows (`connect` / `accept` / `send` / `recv`).*
+</details>
+
 > *Same client–server idea, two very different promises about delivery.*
 </details>
 
@@ -221,7 +236,7 @@ Tracing the course, one hop at a time:
   3   03_ip_addressing           subnetting · VLSM
   4   04_packet_analysis         Wireshark header reading
   5   05_application_layer       web · mail · DNS servers
-  6   06_socket_programming      udp
+  6   06_socket_programming      udp · tcp
   7      *        *        *     Request timed out.
 
 Trace not complete.
@@ -274,7 +289,7 @@ python basic_server.py
 python basic_client.py
 ```
 
-Both sides use `localhost` and port `1202`, so the two programs talk on your own machine. Stop a server with `Ctrl+C`, or by sending its exit message (`exit` / `goodbye`, depending on the task).
+Both sides use `localhost`. The port is set at the top of each file and matches between the server and client of a task: UDP uses `1202`, and TCP uses `1201`, `1204`, or `1207` depending on the task.
 
 Example session (UDP, task 1):
 
@@ -303,6 +318,7 @@ Modified Message: HELLO NETWORK
 ![](https://img.shields.io/badge/Services-DNS-e6eef3?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Language-Python-e6eef3?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Sockets-UDP-e6eef3?style=flat-square&logoColor=white)
+![](https://img.shields.io/badge/Sockets-TCP-e6eef3?style=flat-square&logoColor=white)
 
 </div>
 
