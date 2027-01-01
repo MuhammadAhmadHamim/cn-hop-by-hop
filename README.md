@@ -352,4 +352,3 @@ This repo holds everything I learned in the course, not just a final project. So
 *One hop at a time. TTL not yet exceeded.*
 
 </div>
-| **Calculator** | The client sends an arithmetic expression and the server computes and returns the result |
