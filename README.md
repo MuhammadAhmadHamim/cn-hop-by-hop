@@ -116,9 +116,13 @@ cn-hop-by-hop/
             |   ├── basic_client.py
             |   └── basic_server.py
             |
-            └── 02_continuous_working/
-                ├── continuous_client.py
-                └── continuous_server.py
+            ├── 02_continuous_working/
+            |   ├── continuous_client.py
+            |   └── continuous_server.py
+            |
+            └── 03_chatting/
+                ├── chat_client.py
+                └── chat_server.py
 ```
 
 > Folders appear as the labs happen. Names above are the plan. A concept only gets its own subfolder once a second lab needs it.
@@ -218,6 +222,7 @@ cn-hop-by-hop/
 |---|---|
 | **Basic Working** | A client connects, sends a lowercase message, receives it in uppercase, and the connection closes |
 | **Continuous Working** | One connection stays open while messages flow until the user types `exit` |
+| **Chatting** | The server answers five messages with a fixed sequence of replies and ends with a goodbye |
 
 > *The client and server agree on a connection before any data flows (`connect` / `accept` / `send` / `recv`).*
 </details>
